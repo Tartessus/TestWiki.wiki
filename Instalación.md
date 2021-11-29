@@ -6,5 +6,5 @@ Finalizar con `npm install`
 
 ### Quiere volver al inicio
 
-[Inicio](home)
+[Inicio](Home)
 
