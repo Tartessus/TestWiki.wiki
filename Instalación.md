@@ -4,6 +4,8 @@
 
 Finalizar con `npm install` 
 
+Limpiar las ramas creadas
+
 ### Quiere volver al inicio
 
 [Inicio](Home)
